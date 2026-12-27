@@ -21,7 +21,7 @@ const FaqAccordion = () => {
     },
     {
       q: "When is the official mainnet launch?",
-      a: "Our launch is scheduled for Q2 2025, following the completion of all security audits and extensive beta testing with our community. Check the Roadmap for specific milestones!",
+      a: "Our launch is scheduled for 2027, following the completion of all security audits and extensive beta testing with our community. Check the Roadmap for specific milestones!",
     },
   ];
 
